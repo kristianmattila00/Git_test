@@ -1,0 +1,8 @@
+#ingnores all files with the following file extentions:
+*.png
+*.txt
+*.doc
+*.docx
+*.jpg
+
+#ingnores whole folder and all its content
